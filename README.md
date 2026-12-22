@@ -1,6 +1,6 @@
 # Upcipe public support pages
 
-Static English and Turkish support pages and a privacy policy in five languages for Upcipe, operated by Osman Özbek.
+Static support pages and a privacy policy in English, German, Spanish, French and Turkish for Upcipe, operated by Osman Özbek.
 Contact: osmann.ozbekk@gmail.com.
 
 Publish with GitHub Pages from the `main` branch, repository root. No build,
